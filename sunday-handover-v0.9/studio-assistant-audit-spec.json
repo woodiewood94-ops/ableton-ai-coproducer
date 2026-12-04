@@ -1,0 +1,30 @@
+{
+  "version": "0.1",
+  "role": "Studio Assistant",
+  "mode": "read_only_propose",
+  "checks": [
+    {"id": "transport", "category": "session_hygiene", "action": "verify stopped playback and recording"},
+    {"id": "locators", "category": "locator_alignment", "action": "check End and cue locators"},
+    {"id": "loop", "category": "locator_alignment", "action": "compare loop state and boundaries"},
+    {"id": "empty_tracks", "category": "session_hygiene", "action": "find empty or unassigned regular tracks"},
+    {"id": "clip_edges", "category": "zero_clip_cutting", "action": "find tails crossing End; flag rounding separately"},
+    {"id": "channel_identity", "category": "channel_organization", "action": "check names, colors, and role labels"},
+    {"id": "top_down_order", "category": "channel_organization", "action": "propose listening-priority order; never move automatically"},
+    {"id": "routing", "category": "channel_organization", "action": "report groups, buses, returns, and routing without changing them"},
+    {"id": "readiness", "category": "readiness", "action": "generate Tracking, Arrangement, Mix, and Bounce gates"},
+    {"id": "cue_sheet", "category": "arrangement", "action": "generate section and transition cue sheet"}
+  ],
+  "safety": {
+    "read_only_default": true,
+    "no_direct_als_edits": true,
+    "creative_changes_require_producer_approval": true,
+    "preserve_manual_overrides": true,
+    "rounding_tolerance_beats": 0.01,
+    "never_trim_without_approval": true
+  },
+  "report": {
+    "required_sections": ["session", "findings", "proposals", "readiness", "cue_sheet", "audit"],
+    "statuses": ["pass", "review", "blocked", "not_checked"],
+    "proposal_fields": ["category", "track", "before", "after", "reason", "approval_required"]
+  }
+}

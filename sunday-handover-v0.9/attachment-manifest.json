@@ -1,0 +1,136 @@
+{
+  "version": "0.9",
+  "scope": "offline_demo_handover",
+  "attachments": [
+    {
+      "path": ".github/workflows/offline-tests.yml",
+      "sha256": "ac89a6de3934a4b4225bbdf5c4b81ccf1e6edf78e9345bf01fca274c416c0586",
+      "bytes": 466
+    },
+    {
+      "path": "DEVELOPER_QUICKSTART.md",
+      "sha256": "537a10593fa0e46a3bdac344348494bfbbdf41f409aa77ec35195a53ecf4f3a5",
+      "bytes": 1939
+    },
+    {
+      "path": "FINAL_HANDOVER_SUMMARY.md",
+      "sha256": "640b8f1df5f921edc0f86d9aefb556510edca618ca8344e6a251a6a4319d92cf",
+      "bytes": 1674
+    },
+    {
+      "path": "HANDOFF_MESSAGE.md",
+      "sha256": "b81fa5b1c62b7ebc2c15b64df565daa4aa6b90b38ff013e938eabfc5a2f0626e",
+      "bytes": 1142
+    },
+    {
+      "path": "HANDOVER.md",
+      "sha256": "a2a1f1a45ac6ac00d778900e8a88de4e6cb7179d91c6d27706ac16d8913bb898",
+      "bytes": 1214
+    },
+    {
+      "path": "OFFLINE_CI.md",
+      "sha256": "994efd977e8d2200b40e4ccacf47a4322efc8f4f8eaf421cd2ef2940c24c90fa",
+      "bytes": 373
+    },
+    {
+      "path": "README.md",
+      "sha256": "6e3c98a4eab2d928b97215a9f42a7088584d1cb1890d15b4c2ce33320f63620d",
+      "bytes": 552
+    },
+    {
+      "path": "RELEASE_NOTES_v0.6.md",
+      "sha256": "d1e76fc529f5f17f2b9304f3c9a3e4e3a725f90e12288251103b0bcbccf1c91b",
+      "bytes": 1165
+    },
+    {
+      "path": "audit.md",
+      "sha256": "309b7eddf2eedea4846ee806a7a214cff30d6d17586444f617e95e0964af5450",
+      "bytes": 1860
+    },
+    {
+      "path": "demo-output.json",
+      "sha256": "54e09119cd45773be4e6e2605c925bfaee35d2531622c869429601b1dd97a5d0",
+      "bytes": 101067
+    },
+    {
+      "path": "event_store.py",
+      "sha256": "a217a3000e624b4592a8ea9640e65625ca04db4a3792b93b11ab1a5e09f13a09",
+      "bytes": 1807
+    },
+    {
+      "path": "gemini-review-final-staging.md",
+      "sha256": "37abe1e1e08c6c16f626d64eba1dd16675f5ba0444fcb9bf5b131459167a2655",
+      "bytes": 1640
+    },
+    {
+      "path": "gemini-review-sunday-handover.md",
+      "sha256": "501623185e6376bff5ca14ef501c8a07290d5486ee555ab31173920f925767cb",
+      "bytes": 2820
+    },
+    {
+      "path": "handover-demo-approved.json",
+      "sha256": "80a57775c2932810c3c65c85f0296c651afb3ec9a38d45d8fe4568476141cb95",
+      "bytes": 101192
+    },
+    {
+      "path": "handover-demo-rejected.json",
+      "sha256": "f0d2eaacd9bc1dc709e454e6cf3b308230f1ab89cf701c54eeaf24dbcfd530a0",
+      "bytes": 100467
+    },
+    {
+      "path": "handover_demo.py",
+      "sha256": "ad7bdd2f967ef3a9e08a420ffc63d80685ab76d2346a7c46e83896d5c312916a",
+      "bytes": 1188
+    },
+    {
+      "path": "latin-slap-studio-assistant-audit.json",
+      "sha256": "11f6520e87135719eb8b3df011284efc3a34fa8502a363bf986b0df71d887582",
+      "bytes": 41884
+    },
+    {
+      "path": "orchestrator.py",
+      "sha256": "8ede9753e2dec068f9442c238287bd1b735ffee943cecc79587c9b4037de92f2",
+      "bytes": 6709
+    },
+    {
+      "path": "readonly_ableton_adapter.py",
+      "sha256": "1a4977fa1deeb9b3d05c4b3e2c944d9210b70cdbae643e7f82a695375a45ef2d",
+      "bytes": 965
+    },
+    {
+      "path": "request_router.py",
+      "sha256": "eab45f7908c415a14d1db8838b195a7a98cd337f1f04a5d4846c4dfca4a35a23",
+      "bytes": 1112
+    },
+    {
+      "path": "studio-assistant-audit-spec.json",
+      "sha256": "3604dd2d9ba1f183e2c2f0ddf745d1bd65fe64648547b283f87cbc9a09caf22f",
+      "bytes": 1787
+    },
+    {
+      "path": "studio_adapter.py",
+      "sha256": "fcbdc4529134777f055eb77f9759ef83209a9325e0c2aeae8cdd5077d6a07ae8",
+      "bytes": 1195
+    },
+    {
+      "path": "test_orchestrator.py",
+      "sha256": "23fd615b1daaa721a2cfcf03feda06f36850e8a22753387769c4b1fc13b5ddcd",
+      "bytes": 4997
+    },
+    {
+      "path": "test_readonly_ableton_adapter.py",
+      "sha256": "6dab5327180b85c7e75a98dd3db49a921ebced26ded9142b1840488249201e71",
+      "bytes": 960
+    },
+    {
+      "path": "test_request_router.py",
+      "sha256": "b3751a10c78b7d665d8bba0980d8568c976b1cacf9c1e426c563e85300109b95",
+      "bytes": 1092
+    },
+    {
+      "path": "test_studio_adapter.py",
+      "sha256": "0d5cb504a03ff1a3fe89ded30f3edac3058aac97e2367e73740c29e18c9ac380",
+      "bytes": 947
+    }
+  ]
+}
