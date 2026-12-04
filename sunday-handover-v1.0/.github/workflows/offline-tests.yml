@@ -1,0 +1,20 @@
+name: Offline Co-Producer tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run offline suite
+        working-directory: sunday-handover-v0.9
+        run: python -m unittest -q
+      - name: Run demo fixtures
+        working-directory: sunday-handover-v0.9
+        run: python handover_demo.py

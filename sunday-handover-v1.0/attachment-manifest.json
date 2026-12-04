@@ -1,0 +1,146 @@
+{
+  "version": "1.0",
+  "scope": "offline_demo_handover",
+  "attachments": [
+    {
+      "path": ".github/workflows/offline-tests.yml",
+      "sha256": "ac89a6de3934a4b4225bbdf5c4b81ccf1e6edf78e9345bf01fca274c416c0586",
+      "bytes": 466
+    },
+    {
+      "path": "DEVELOPER_QUICKSTART.md",
+      "sha256": "537a10593fa0e46a3bdac344348494bfbbdf41f409aa77ec35195a53ecf4f3a5",
+      "bytes": 1939
+    },
+    {
+      "path": "FINAL_HANDOVER_SUMMARY.md",
+      "sha256": "79aa65b84d4f8f185e3f5a36440c8fe72725fea96ee00d9c947d53543205aa37",
+      "bytes": 1674
+    },
+    {
+      "path": "HANDOFF_MESSAGE.md",
+      "sha256": "b81fa5b1c62b7ebc2c15b64df565daa4aa6b90b38ff013e938eabfc5a2f0626e",
+      "bytes": 1142
+    },
+    {
+      "path": "HANDOVER.md",
+      "sha256": "1d47b940075891f0dabaee467270451ab791d556a7d5c401964062f02372794a",
+      "bytes": 1214
+    },
+    {
+      "path": "OFFLINE_CI.md",
+      "sha256": "994efd977e8d2200b40e4ccacf47a4322efc8f4f8eaf421cd2ef2940c24c90fa",
+      "bytes": 373
+    },
+    {
+      "path": "README.md",
+      "sha256": "06b4e8005cd83af624187f3017b21426464045dd79cf0b7edaa12d616cf763f0",
+      "bytes": 552
+    },
+    {
+      "path": "RELEASE_NOTES_v0.6.md",
+      "sha256": "f86ecae951fee84491e01d84147afffdf95cfa955ad3447c5839c8998de8481e",
+      "bytes": 1165
+    },
+    {
+      "path": "audit.md",
+      "sha256": "bf4213e5f896c45ab87a6b9eedc8d44e3e4fe35c6f4c04130a6c860c0bc3f730",
+      "bytes": 1860
+    },
+    {
+      "path": "demo-output.json",
+      "sha256": "54e09119cd45773be4e6e2605c925bfaee35d2531622c869429601b1dd97a5d0",
+      "bytes": 101067
+    },
+    {
+      "path": "event_store.py",
+      "sha256": "a217a3000e624b4592a8ea9640e65625ca04db4a3792b93b11ab1a5e09f13a09",
+      "bytes": 1807
+    },
+    {
+      "path": "gemini-review-final-staging.md",
+      "sha256": "448de982c88c43e1cac7241d376933367bbe9bb756d8e091adc0ec13dc5c293d",
+      "bytes": 1640
+    },
+    {
+      "path": "gemini-review-sunday-handover.md",
+      "sha256": "45c1c83bfe945ec42397aa43d97a7666f45f61e7033662585cba4706d25ffab6",
+      "bytes": 2820
+    },
+    {
+      "path": "handover-demo-approved.json",
+      "sha256": "068866d2f65c73aaf7ebdd2dd74dd4dbe373a8008dc56d83dfb4d01ad10901f4",
+      "bytes": 101192
+    },
+    {
+      "path": "handover-demo-rejected.json",
+      "sha256": "4d309194ab267571e65d3a0ff6046a0844d1459afba556b05120fa76095e7e82",
+      "bytes": 100467
+    },
+    {
+      "path": "handover_demo.py",
+      "sha256": "ad7bdd2f967ef3a9e08a420ffc63d80685ab76d2346a7c46e83896d5c312916a",
+      "bytes": 1188
+    },
+    {
+      "path": "latin-slap-studio-assistant-audit.json",
+      "sha256": "11f6520e87135719eb8b3df011284efc3a34fa8502a363bf986b0df71d887582",
+      "bytes": 41884
+    },
+    {
+      "path": "live_bridge_readonly.py",
+      "sha256": "4796733def4d60f4940b025c9582d2d36a2895866858e099daad3afa3804f119",
+      "bytes": 1390
+    },
+    {
+      "path": "orchestrator.py",
+      "sha256": "8ede9753e2dec068f9442c238287bd1b735ffee943cecc79587c9b4037de92f2",
+      "bytes": 6709
+    },
+    {
+      "path": "readonly_ableton_adapter.py",
+      "sha256": "1a4977fa1deeb9b3d05c4b3e2c944d9210b70cdbae643e7f82a695375a45ef2d",
+      "bytes": 965
+    },
+    {
+      "path": "request_router.py",
+      "sha256": "eab45f7908c415a14d1db8838b195a7a98cd337f1f04a5d4846c4dfca4a35a23",
+      "bytes": 1112
+    },
+    {
+      "path": "studio-assistant-audit-spec.json",
+      "sha256": "3604dd2d9ba1f183e2c2f0ddf745d1bd65fe64648547b283f87cbc9a09caf22f",
+      "bytes": 1787
+    },
+    {
+      "path": "studio_adapter.py",
+      "sha256": "fcbdc4529134777f055eb77f9759ef83209a9325e0c2aeae8cdd5077d6a07ae8",
+      "bytes": 1195
+    },
+    {
+      "path": "test_live_bridge_readonly.py",
+      "sha256": "03dab9547a4aa5e07b1715af418986b254c1fe0aaadb0cc63d4dcc46e6229b8e",
+      "bytes": 1336
+    },
+    {
+      "path": "test_orchestrator.py",
+      "sha256": "23fd615b1daaa721a2cfcf03feda06f36850e8a22753387769c4b1fc13b5ddcd",
+      "bytes": 4997
+    },
+    {
+      "path": "test_readonly_ableton_adapter.py",
+      "sha256": "6dab5327180b85c7e75a98dd3db49a921ebced26ded9142b1840488249201e71",
+      "bytes": 960
+    },
+    {
+      "path": "test_request_router.py",
+      "sha256": "b3751a10c78b7d665d8bba0980d8568c976b1cacf9c1e426c563e85300109b95",
+      "bytes": 1092
+    },
+    {
+      "path": "test_studio_adapter.py",
+      "sha256": "0d5cb504a03ff1a3fe89ded30f3edac3058aac97e2367e73740c29e18c9ac380",
+      "bytes": 947
+    }
+  ]
+}

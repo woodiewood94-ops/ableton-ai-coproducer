@@ -1,0 +1,3036 @@
+{
+  "artifact_type": "offline_demo",
+  "decision": "rejected",
+  "live_state_claim": false,
+  "proposal": {
+    "proposal_id": "sa-cleanup-001",
+    "project_id": "latin-slap-demo",
+    "specialist": "Studio Assistant",
+    "action": "review_cleanup",
+    "changes": [
+      "Review proposal",
+      "Review proposal",
+      "Review proposal",
+      "Review proposal",
+      "Review proposal",
+      "Review proposal"
+    ],
+    "approval_required": true,
+    "applied": false,
+    "proposal_sha256": "9a1cb567be477d006f85db29608b68576233ffb8750c2e03af287c2b8ce8bb78"
+  },
+  "decision_record": {
+    "proposal_sha256": "9a1cb567be477d006f85db29608b68576233ffb8750c2e03af287c2b8ce8bb78",
+    "actor": "Producer",
+    "reason": "Producer wants a narrower proposal",
+    "status": "rejected"
+  },
+  "events": [
+    {
+      "kind": "request_received",
+      "body": {
+        "request": "Audit the untidy project and propose safe cleanup.",
+        "context": {
+          "project_id": "latin-slap-demo",
+          "tempo_bpm": 138,
+          "genre": "Afro Bass House",
+          "end_beat": 520
+        }
+      },
+      "timestamp": "2026-12-04T09:00:00+00:00"
+    },
+    {
+      "kind": "request_classified",
+      "body": {
+        "route": "studio_assistant",
+        "role": "Studio Assistant",
+        "status": "connected"
+      },
+      "timestamp": "2026-12-04T09:00:00+00:00"
+    },
+    {
+      "kind": "project_snapshot",
+      "body": {
+        "specialist": "Studio Assistant",
+        "status": "observed",
+        "source": "/Users/woodie/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/ableton-co-producer/github-handover-staging/sunday-handover-v1.0/latin-slap-studio-assistant-audit.json",
+        "findings": [
+          {
+            "id": "transport",
+            "category": "session_hygiene",
+            "status": "review",
+            "finding": "Playback and recording are stopped. No tracks are muted or soloed. 5-Serum 2 is record-armed."
+          },
+          {
+            "id": "locators",
+            "category": "locator_alignment",
+            "status": "review",
+            "finding": "No section, transition, or End locators are defined."
+          },
+          {
+            "id": "loop",
+            "category": "locator_alignment",
+            "status": "review",
+            "finding": "Loop disabled. The stored brace spans beats 0\u2013516 (bars 1\u2013130). Cue alignment awaits approved locators."
+          },
+          {
+            "id": "empty_tracks",
+            "category": "session_hygiene",
+            "status": "review",
+            "finding": "10-MIDI and 18-MIDI have no clips or devices and are assigned No Output. Their intended use is unconfirmed."
+          },
+          {
+            "id": "clip_edges",
+            "category": "zero_clip_cutting",
+            "status": "blocked",
+            "finding": "End-relative overruns and rounding differences require a unique approved End locator. The latest inspected edge is beat 688. Live reports song length 720 beats."
+          },
+          {
+            "id": "channel_identity",
+            "category": "channel_organization",
+            "status": "review",
+            "finding": "Bass, drums, and vocals have group role labels. 1-Group and 15-Group lack role labels. Several channels use source filenames or instrument names. Color indices vary within groups."
+          },
+          {
+            "id": "top_down_order",
+            "category": "channel_organization",
+            "status": "review",
+            "finding": "The current hierarchy leads with Bass, then Drums, musical layers, Vocals, and FX. Producer listening priority is unconfirmed."
+          },
+          {
+            "id": "routing",
+            "category": "channel_organization",
+            "status": "pass",
+            "finding": "The inspected outputs follow the group structure. Bass, Drums, Vocals, and musical layers feed 1-Group, then Main. 15-Group feeds 7 Drums. Tracks 30 and 31 feed Main directly. Trombone and radio noise send to A-Reverb. No nonzero regular-track sends to B-Delay were found."
+          },
+          {
+            "id": "readiness",
+            "category": "readiness",
+            "status": "review",
+            "finding": "Tracking, Arrangement, and Mix require review. The Bounce gate is blocked pending an approved delivery range and tail audition."
+          },
+          {
+            "id": "cue_sheet",
+            "category": "arrangement",
+            "status": "blocked",
+            "finding": "Clip and loop reference points are available. Named section and transition intervals require locators."
+          }
+        ],
+        "evidence": {
+          "project_id": "latin-slap-demo",
+          "session": {
+            "set_name": "Latin slap - recover - ai test",
+            "file_path": "/Users/woodie/Documents/Work in Progess/1 Track a Week /2026/DMR WIP/Latin Slap/Latin slap Project/Latin slap - recover - ai test.als",
+            "live_version": "12.4.16",
+            "bridge_version": "2.0.1",
+            "tempo": 138.0,
+            "signature_numerator": 4,
+            "signature_denominator": 4,
+            "track_count": 31,
+            "return_track_count": 2,
+            "scene_count": 8,
+            "current_song_time": 175.44746666666666,
+            "song_length": 720.0,
+            "is_playing": false,
+            "record_mode": false,
+            "loop": false,
+            "loop_start": 0.0,
+            "loop_length": 516.0,
+            "overall_status": "review",
+            "group_count": 5,
+            "regular_tracks_inspected": 26,
+            "tracks_with_arrangement_clips": 24,
+            "arrangement_clip_count": 1168,
+            "session_clip_count": 0,
+            "master_track": {
+              "name": "Master",
+              "volume": 0.8500000238418579,
+              "panning": 0.0,
+              "devices": [
+                {
+                  "index": 0,
+                  "name": "Audio Effect Rack",
+                  "type": "rack"
+                }
+              ]
+            },
+            "track_inventory": [
+              {
+                "index": 0,
+                "id": "4c5274e0ba564428af2d73886d17ff60:1",
+                "name": "1-Group",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": null,
+                "volume": 0.597,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Compressor",
+                  "Utility",
+                  "FabFilter Pro-Q 4"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 22,
+                  "group": {
+                    "name": "1-Group",
+                    "is_foldable": true,
+                    "is_grouped": false,
+                    "fold_state": false,
+                    "group_track": null
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "Main",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": null
+              },
+              {
+                "index": 1,
+                "id": "4c5274e0ba564428af2d73886d17ff60:2",
+                "name": "2 Bass",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": null,
+                "volume": 0.567,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Glue Compressor",
+                  "iZotope Trash 2",
+                  "Saturator",
+                  "Compressor",
+                  "Compressor",
+                  "FabFilter Pro-Q 4",
+                  "Pro-Q 3",
+                  "Ozone 12"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 22,
+                  "group": {
+                    "name": "2 Bass",
+                    "is_foldable": true,
+                    "is_grouped": true,
+                    "fold_state": false,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": null
+              },
+              {
+                "index": 2,
+                "id": "4c5274e0ba564428af2d73886d17ff60:3",
+                "name": "3-Serum 2",
+                "type": "midi",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.582,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Serum 2",
+                  "Neutron 5 Clipper",
+                  "EQ Eight",
+                  "Limiter",
+                  "Utility"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 22,
+                  "group": {
+                    "name": "3-Serum 2",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "2 Bass"
+                  }
+                },
+                "in": {
+                  "display_name": "All Ins",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "2 Bass",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 1
+              },
+              {
+                "index": 3,
+                "id": "4c5274e0ba564428af2d73886d17ff60:4",
+                "name": "4-Serum 2",
+                "type": "midi",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.657,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Serum 2",
+                  "EQ Eight",
+                  "Auto Filter",
+                  "Utility"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 3,
+                  "group": {
+                    "name": "4-Serum 2",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "2 Bass"
+                  }
+                },
+                "in": {
+                  "display_name": "All Ins",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "2 Bass",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 4,
+                "id": "4c5274e0ba564428af2d73886d17ff60:5",
+                "name": "5-Serum 2",
+                "type": "midi",
+                "muted": false,
+                "soloed": false,
+                "armed": true,
+                "volume": 0.507,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Serum 2",
+                  "EQ Eight"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 3,
+                  "group": {
+                    "name": "5-Serum 2",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "2 Bass"
+                  }
+                },
+                "in": {
+                  "display_name": "All Ins",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "2 Bass",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 5,
+                "id": "4c5274e0ba564428af2d73886d17ff60:6",
+                "name": "6-Serum 2",
+                "type": "midi",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.515,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Serum 2",
+                  "EQ Eight"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 10,
+                  "group": {
+                    "name": "6-Serum 2",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "2 Bass"
+                  }
+                },
+                "in": {
+                  "display_name": "All Ins",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "2 Bass",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 1
+              },
+              {
+                "index": 6,
+                "id": "4c5274e0ba564428af2d73886d17ff60:7",
+                "name": "7 Drums",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": null,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Neutron 5 Clipper",
+                  "Glue Compressor",
+                  "Saturator"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 9,
+                  "group": {
+                    "name": "7 Drums",
+                    "is_foldable": true,
+                    "is_grouped": true,
+                    "fold_state": false,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": null
+              },
+              {
+                "index": 7,
+                "id": "4c5274e0ba564428af2d73886d17ff60:8",
+                "name": "8-SS_FA_120_drum_loop_are_you_heaven",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.767,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 9,
+                  "group": {
+                    "name": "8-SS_FA_120_drum_loop_are_you_heaven",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "7 Drums"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "7 Drums",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 8,
+                "id": "4c5274e0ba564428af2d73886d17ff60:9",
+                "name": "9-T_TSTN2_kick_oneshot_fifth",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 22,
+                  "group": {
+                    "name": "9-T_TSTN2_kick_oneshot_fifth",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "7 Drums"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "7 Drums",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 9,
+                "id": "4c5274e0ba564428af2d73886d17ff60:10",
+                "name": "10-MIDI",
+                "type": "midi",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 9,
+                  "group": {
+                    "name": "10-MIDI",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "7 Drums"
+                  }
+                },
+                "in": {
+                  "display_name": "All Ins",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "No Output",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 1
+              },
+              {
+                "index": 10,
+                "id": "4c5274e0ba564428af2d73886d17ff60:11",
+                "name": "11-91V_RTH_128_drum_top_loop_torque",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 9,
+                  "group": {
+                    "name": "11-91V_RTH_128_drum_top_loop_torque",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "7 Drums"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "7 Drums",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 11,
+                "id": "4c5274e0ba564428af2d73886d17ff60:12",
+                "name": "12-FSS_DPHE2_125_bongo_loop_fae",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.782,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "EQ Eight"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 24,
+                  "group": {
+                    "name": "12-FSS_DPHE2_125_bongo_loop_fae",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "7 Drums"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "7 Drums",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 12,
+                "id": "4c5274e0ba564428af2d73886d17ff60:13",
+                "name": "13-AU_DAH_120_perc_misc_ultramodern",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.692,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 23,
+                  "group": {
+                    "name": "13-AU_DAH_120_perc_misc_ultramodern",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "7 Drums"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "7 Drums",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 13,
+                "id": "4c5274e0ba564428af2d73886d17ff60:14",
+                "name": "14-T_TSOT5_128_shaker_loop_hydro",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.475,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 10,
+                  "group": {
+                    "name": "14-T_TSOT5_128_shaker_loop_hydro",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "7 Drums"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "7 Drums",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 14,
+                "id": "4c5274e0ba564428af2d73886d17ff60:15",
+                "name": "15-Group",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": null,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Neutron 5 Clipper"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 25,
+                  "group": {
+                    "name": "15-Group",
+                    "is_foldable": true,
+                    "is_grouped": true,
+                    "fold_state": false,
+                    "group_track": "7 Drums"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "7 Drums",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": null
+              },
+              {
+                "index": 15,
+                "id": "4c5274e0ba564428af2d73886d17ff60:16",
+                "name": "16-KSHMR_sok5_130_tops_baile_hype_it",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.587,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 25,
+                  "group": {
+                    "name": "16-KSHMR_sok5_130_tops_baile_hype_it",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "15-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "15-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 16,
+                "id": "4c5274e0ba564428af2d73886d17ff60:17",
+                "name": "17-KSHMR_sok5_130_tops_baile_hype_it",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.635,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 11,
+                  "group": {
+                    "name": "17-KSHMR_sok5_130_tops_baile_hype_it",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "15-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "15-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 17,
+                "id": "4c5274e0ba564428af2d73886d17ff60:18",
+                "name": "18-MIDI",
+                "type": "midi",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 8,
+                  "group": {
+                    "name": "18-MIDI",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "All Ins",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "No Output",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 1
+              },
+              {
+                "index": 18,
+                "id": "4c5274e0ba564428af2d73886d17ff60:19",
+                "name": "19-91V_SF_125_piano_broken_ambient_chords_Am",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.572,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 16,
+                  "group": {
+                    "name": "19-91V_SF_125_piano_broken_ambient_chords_Am",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 19,
+                "id": "4c5274e0ba564428af2d73886d17ff60:20",
+                "name": "20-SP_BP_117_log_drum_fire_Amin",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 10,
+                  "group": {
+                    "name": "20-SP_BP_117_log_drum_fire_Amin",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 20,
+                "id": "4c5274e0ba564428af2d73886d17ff60:21",
+                "name": "21-STCR2_LHTR_126_Horn_Caliente_Am",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.382,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Audio Effect Rack"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 12,
+                  "group": {
+                    "name": "21-STCR2_LHTR_126_Horn_Caliente_Am",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 21,
+                "id": "4c5274e0ba564428af2d73886d17ff60:22",
+                "name": "22-jc_cs_114_mambo_trombones_Amin",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.592,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "EQ Eight",
+                  "Audio Effect Rack"
+                ],
+                "details": {
+                  "sends": [
+                    0.3999996781349182,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 0,
+                  "group": {
+                    "name": "22-jc_cs_114_mambo_trombones_Amin",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 22,
+                "id": "4c5274e0ba564428af2d73886d17ff60:23",
+                "name": "23 Vocals",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": null,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 26,
+                  "group": {
+                    "name": "23 Vocals",
+                    "is_foldable": true,
+                    "is_grouped": true,
+                    "fold_state": false,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": null
+              },
+              {
+                "index": 23,
+                "id": "4c5274e0ba564428af2d73886d17ff60:24",
+                "name": "24-91V_SF_128_vocal_hook_pitched_lost_retro_wet_Am",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.697,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Audio Effect Rack"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 26,
+                  "group": {
+                    "name": "24-91V_SF_128_vocal_hook_pitched_lost_retro_wet_Am",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "23 Vocals"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "23 Vocals",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 24,
+                "id": "4c5274e0ba564428af2d73886d17ff60:25",
+                "name": "25-DS_LTH_120_vocal_hook_male_amor_chorus_dry_Amin",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.592,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Compressor"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 2,
+                  "group": {
+                    "name": "25-DS_LTH_120_vocal_hook_male_amor_chorus_dry_Amin",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "23 Vocals"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "23 Vocals",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 25,
+                "id": "4c5274e0ba564428af2d73886d17ff60:26",
+                "name": "26-AU_DAH_fx_downlifter_muffin",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.592,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 1,
+                  "group": {
+                    "name": "26-AU_DAH_fx_downlifter_muffin",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 26,
+                "id": "4c5274e0ba564428af2d73886d17ff60:27",
+                "name": "27-47_RKU_IOG_Fx_Sweep_Down_Dm",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 8,
+                  "group": {
+                    "name": "27-47_RKU_IOG_Fx_Sweep_Down_Dm",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 27,
+                "id": "4c5274e0ba564428af2d73886d17ff60:28",
+                "name": "28-91V_SF_128_vocal_fx_loop_riser_lost_gated_Am",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 21,
+                  "group": {
+                    "name": "28-91V_SF_128_vocal_fx_loop_riser_lost_gated_Am",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 28,
+                "id": "4c5274e0ba564428af2d73886d17ff60:29",
+                "name": "29-BOS_BIV_128_FX_Riser_Loop_Root_Am",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.717,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 7,
+                  "group": {
+                    "name": "29-BOS_BIV_128_FX_Riser_Loop_Root_Am",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 29,
+                "id": "4c5274e0ba564428af2d73886d17ff60:30",
+                "name": "30-GLTCH_SFX_Ildcend",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.319,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 9,
+                  "group": {
+                    "name": "30-GLTCH_SFX_Ildcend",
+                    "is_foldable": false,
+                    "is_grouped": false,
+                    "fold_state": null,
+                    "group_track": null
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "Main",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 30,
+                "id": "4c5274e0ba564428af2d73886d17ff60:31",
+                "name": "31-SPLC-4168_FX_Loop_Radio_Noise_Feedback_Static_Fuzz",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.44,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.4999997615814209,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 24,
+                  "group": {
+                    "name": "31-SPLC-4168_FX_Loop_Radio_Noise_Feedback_Static_Fuzz",
+                    "is_foldable": false,
+                    "is_grouped": false,
+                    "fold_state": null,
+                    "group_track": null
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "Main",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              }
+            ],
+            "return_inventory": [
+              {
+                "index": 0,
+                "name": "A-Reverb",
+                "volume": 0.8500000238418579,
+                "panning": 0.0,
+                "mute": false,
+                "solo": false,
+                "devices": [
+                  {
+                    "index": 0,
+                    "name": "Reverb",
+                    "type": "audio_effect"
+                  }
+                ]
+              },
+              {
+                "index": 1,
+                "name": "B-Delay",
+                "volume": 0.8500000238418579,
+                "panning": 0.0,
+                "mute": false,
+                "solo": false,
+                "devices": [
+                  {
+                    "index": 0,
+                    "name": "Delay",
+                    "type": "audio_effect"
+                  }
+                ]
+              }
+            ]
+          },
+          "read_only": true
+        },
+        "recommendations": [
+          "Review proposal",
+          "Review proposal",
+          "Review proposal",
+          "Review proposal",
+          "Review proposal",
+          "Review proposal"
+        ]
+      },
+      "timestamp": "2026-12-04T09:00:00+00:00"
+    },
+    {
+      "kind": "task_delegated",
+      "body": {
+        "role": "Studio Assistant",
+        "reason": "session hygiene and audit request",
+        "scope": "read_only"
+      },
+      "timestamp": "2026-12-04T09:00:00+00:00"
+    },
+    {
+      "kind": "specialist_observation",
+      "body": {
+        "specialist": "Studio Assistant",
+        "status": "observed",
+        "source": "/Users/woodie/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/outputs/ableton-co-producer/github-handover-staging/sunday-handover-v1.0/latin-slap-studio-assistant-audit.json",
+        "findings": [
+          {
+            "id": "transport",
+            "category": "session_hygiene",
+            "status": "review",
+            "finding": "Playback and recording are stopped. No tracks are muted or soloed. 5-Serum 2 is record-armed."
+          },
+          {
+            "id": "locators",
+            "category": "locator_alignment",
+            "status": "review",
+            "finding": "No section, transition, or End locators are defined."
+          },
+          {
+            "id": "loop",
+            "category": "locator_alignment",
+            "status": "review",
+            "finding": "Loop disabled. The stored brace spans beats 0\u2013516 (bars 1\u2013130). Cue alignment awaits approved locators."
+          },
+          {
+            "id": "empty_tracks",
+            "category": "session_hygiene",
+            "status": "review",
+            "finding": "10-MIDI and 18-MIDI have no clips or devices and are assigned No Output. Their intended use is unconfirmed."
+          },
+          {
+            "id": "clip_edges",
+            "category": "zero_clip_cutting",
+            "status": "blocked",
+            "finding": "End-relative overruns and rounding differences require a unique approved End locator. The latest inspected edge is beat 688. Live reports song length 720 beats."
+          },
+          {
+            "id": "channel_identity",
+            "category": "channel_organization",
+            "status": "review",
+            "finding": "Bass, drums, and vocals have group role labels. 1-Group and 15-Group lack role labels. Several channels use source filenames or instrument names. Color indices vary within groups."
+          },
+          {
+            "id": "top_down_order",
+            "category": "channel_organization",
+            "status": "review",
+            "finding": "The current hierarchy leads with Bass, then Drums, musical layers, Vocals, and FX. Producer listening priority is unconfirmed."
+          },
+          {
+            "id": "routing",
+            "category": "channel_organization",
+            "status": "pass",
+            "finding": "The inspected outputs follow the group structure. Bass, Drums, Vocals, and musical layers feed 1-Group, then Main. 15-Group feeds 7 Drums. Tracks 30 and 31 feed Main directly. Trombone and radio noise send to A-Reverb. No nonzero regular-track sends to B-Delay were found."
+          },
+          {
+            "id": "readiness",
+            "category": "readiness",
+            "status": "review",
+            "finding": "Tracking, Arrangement, and Mix require review. The Bounce gate is blocked pending an approved delivery range and tail audition."
+          },
+          {
+            "id": "cue_sheet",
+            "category": "arrangement",
+            "status": "blocked",
+            "finding": "Clip and loop reference points are available. Named section and transition intervals require locators."
+          }
+        ],
+        "evidence": {
+          "project_id": "latin-slap-demo",
+          "session": {
+            "set_name": "Latin slap - recover - ai test",
+            "file_path": "/Users/woodie/Documents/Work in Progess/1 Track a Week /2026/DMR WIP/Latin Slap/Latin slap Project/Latin slap - recover - ai test.als",
+            "live_version": "12.4.16",
+            "bridge_version": "2.0.1",
+            "tempo": 138.0,
+            "signature_numerator": 4,
+            "signature_denominator": 4,
+            "track_count": 31,
+            "return_track_count": 2,
+            "scene_count": 8,
+            "current_song_time": 175.44746666666666,
+            "song_length": 720.0,
+            "is_playing": false,
+            "record_mode": false,
+            "loop": false,
+            "loop_start": 0.0,
+            "loop_length": 516.0,
+            "overall_status": "review",
+            "group_count": 5,
+            "regular_tracks_inspected": 26,
+            "tracks_with_arrangement_clips": 24,
+            "arrangement_clip_count": 1168,
+            "session_clip_count": 0,
+            "master_track": {
+              "name": "Master",
+              "volume": 0.8500000238418579,
+              "panning": 0.0,
+              "devices": [
+                {
+                  "index": 0,
+                  "name": "Audio Effect Rack",
+                  "type": "rack"
+                }
+              ]
+            },
+            "track_inventory": [
+              {
+                "index": 0,
+                "id": "4c5274e0ba564428af2d73886d17ff60:1",
+                "name": "1-Group",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": null,
+                "volume": 0.597,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Compressor",
+                  "Utility",
+                  "FabFilter Pro-Q 4"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 22,
+                  "group": {
+                    "name": "1-Group",
+                    "is_foldable": true,
+                    "is_grouped": false,
+                    "fold_state": false,
+                    "group_track": null
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "Main",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": null
+              },
+              {
+                "index": 1,
+                "id": "4c5274e0ba564428af2d73886d17ff60:2",
+                "name": "2 Bass",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": null,
+                "volume": 0.567,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Glue Compressor",
+                  "iZotope Trash 2",
+                  "Saturator",
+                  "Compressor",
+                  "Compressor",
+                  "FabFilter Pro-Q 4",
+                  "Pro-Q 3",
+                  "Ozone 12"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 22,
+                  "group": {
+                    "name": "2 Bass",
+                    "is_foldable": true,
+                    "is_grouped": true,
+                    "fold_state": false,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": null
+              },
+              {
+                "index": 2,
+                "id": "4c5274e0ba564428af2d73886d17ff60:3",
+                "name": "3-Serum 2",
+                "type": "midi",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.582,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Serum 2",
+                  "Neutron 5 Clipper",
+                  "EQ Eight",
+                  "Limiter",
+                  "Utility"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 22,
+                  "group": {
+                    "name": "3-Serum 2",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "2 Bass"
+                  }
+                },
+                "in": {
+                  "display_name": "All Ins",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "2 Bass",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 1
+              },
+              {
+                "index": 3,
+                "id": "4c5274e0ba564428af2d73886d17ff60:4",
+                "name": "4-Serum 2",
+                "type": "midi",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.657,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Serum 2",
+                  "EQ Eight",
+                  "Auto Filter",
+                  "Utility"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 3,
+                  "group": {
+                    "name": "4-Serum 2",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "2 Bass"
+                  }
+                },
+                "in": {
+                  "display_name": "All Ins",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "2 Bass",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 4,
+                "id": "4c5274e0ba564428af2d73886d17ff60:5",
+                "name": "5-Serum 2",
+                "type": "midi",
+                "muted": false,
+                "soloed": false,
+                "armed": true,
+                "volume": 0.507,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Serum 2",
+                  "EQ Eight"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 3,
+                  "group": {
+                    "name": "5-Serum 2",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "2 Bass"
+                  }
+                },
+                "in": {
+                  "display_name": "All Ins",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "2 Bass",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 5,
+                "id": "4c5274e0ba564428af2d73886d17ff60:6",
+                "name": "6-Serum 2",
+                "type": "midi",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.515,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Serum 2",
+                  "EQ Eight"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 10,
+                  "group": {
+                    "name": "6-Serum 2",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "2 Bass"
+                  }
+                },
+                "in": {
+                  "display_name": "All Ins",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "2 Bass",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 1
+              },
+              {
+                "index": 6,
+                "id": "4c5274e0ba564428af2d73886d17ff60:7",
+                "name": "7 Drums",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": null,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Neutron 5 Clipper",
+                  "Glue Compressor",
+                  "Saturator"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 9,
+                  "group": {
+                    "name": "7 Drums",
+                    "is_foldable": true,
+                    "is_grouped": true,
+                    "fold_state": false,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": null
+              },
+              {
+                "index": 7,
+                "id": "4c5274e0ba564428af2d73886d17ff60:8",
+                "name": "8-SS_FA_120_drum_loop_are_you_heaven",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.767,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 9,
+                  "group": {
+                    "name": "8-SS_FA_120_drum_loop_are_you_heaven",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "7 Drums"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "7 Drums",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 8,
+                "id": "4c5274e0ba564428af2d73886d17ff60:9",
+                "name": "9-T_TSTN2_kick_oneshot_fifth",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 22,
+                  "group": {
+                    "name": "9-T_TSTN2_kick_oneshot_fifth",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "7 Drums"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "7 Drums",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 9,
+                "id": "4c5274e0ba564428af2d73886d17ff60:10",
+                "name": "10-MIDI",
+                "type": "midi",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 9,
+                  "group": {
+                    "name": "10-MIDI",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "7 Drums"
+                  }
+                },
+                "in": {
+                  "display_name": "All Ins",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "No Output",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 1
+              },
+              {
+                "index": 10,
+                "id": "4c5274e0ba564428af2d73886d17ff60:11",
+                "name": "11-91V_RTH_128_drum_top_loop_torque",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 9,
+                  "group": {
+                    "name": "11-91V_RTH_128_drum_top_loop_torque",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "7 Drums"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "7 Drums",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 11,
+                "id": "4c5274e0ba564428af2d73886d17ff60:12",
+                "name": "12-FSS_DPHE2_125_bongo_loop_fae",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.782,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "EQ Eight"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 24,
+                  "group": {
+                    "name": "12-FSS_DPHE2_125_bongo_loop_fae",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "7 Drums"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "7 Drums",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 12,
+                "id": "4c5274e0ba564428af2d73886d17ff60:13",
+                "name": "13-AU_DAH_120_perc_misc_ultramodern",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.692,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 23,
+                  "group": {
+                    "name": "13-AU_DAH_120_perc_misc_ultramodern",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "7 Drums"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "7 Drums",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 13,
+                "id": "4c5274e0ba564428af2d73886d17ff60:14",
+                "name": "14-T_TSOT5_128_shaker_loop_hydro",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.475,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 10,
+                  "group": {
+                    "name": "14-T_TSOT5_128_shaker_loop_hydro",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "7 Drums"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "7 Drums",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 14,
+                "id": "4c5274e0ba564428af2d73886d17ff60:15",
+                "name": "15-Group",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": null,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Neutron 5 Clipper"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 25,
+                  "group": {
+                    "name": "15-Group",
+                    "is_foldable": true,
+                    "is_grouped": true,
+                    "fold_state": false,
+                    "group_track": "7 Drums"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "7 Drums",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": null
+              },
+              {
+                "index": 15,
+                "id": "4c5274e0ba564428af2d73886d17ff60:16",
+                "name": "16-KSHMR_sok5_130_tops_baile_hype_it",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.587,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 25,
+                  "group": {
+                    "name": "16-KSHMR_sok5_130_tops_baile_hype_it",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "15-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "15-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 16,
+                "id": "4c5274e0ba564428af2d73886d17ff60:17",
+                "name": "17-KSHMR_sok5_130_tops_baile_hype_it",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.635,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 11,
+                  "group": {
+                    "name": "17-KSHMR_sok5_130_tops_baile_hype_it",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "15-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "15-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 17,
+                "id": "4c5274e0ba564428af2d73886d17ff60:18",
+                "name": "18-MIDI",
+                "type": "midi",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 8,
+                  "group": {
+                    "name": "18-MIDI",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "All Ins",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "No Output",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 1
+              },
+              {
+                "index": 18,
+                "id": "4c5274e0ba564428af2d73886d17ff60:19",
+                "name": "19-91V_SF_125_piano_broken_ambient_chords_Am",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.572,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 16,
+                  "group": {
+                    "name": "19-91V_SF_125_piano_broken_ambient_chords_Am",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 19,
+                "id": "4c5274e0ba564428af2d73886d17ff60:20",
+                "name": "20-SP_BP_117_log_drum_fire_Amin",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 10,
+                  "group": {
+                    "name": "20-SP_BP_117_log_drum_fire_Amin",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 20,
+                "id": "4c5274e0ba564428af2d73886d17ff60:21",
+                "name": "21-STCR2_LHTR_126_Horn_Caliente_Am",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.382,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Audio Effect Rack"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 12,
+                  "group": {
+                    "name": "21-STCR2_LHTR_126_Horn_Caliente_Am",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 21,
+                "id": "4c5274e0ba564428af2d73886d17ff60:22",
+                "name": "22-jc_cs_114_mambo_trombones_Amin",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.592,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "EQ Eight",
+                  "Audio Effect Rack"
+                ],
+                "details": {
+                  "sends": [
+                    0.3999996781349182,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 0,
+                  "group": {
+                    "name": "22-jc_cs_114_mambo_trombones_Amin",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 22,
+                "id": "4c5274e0ba564428af2d73886d17ff60:23",
+                "name": "23 Vocals",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": null,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 26,
+                  "group": {
+                    "name": "23 Vocals",
+                    "is_foldable": true,
+                    "is_grouped": true,
+                    "fold_state": false,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": null
+              },
+              {
+                "index": 23,
+                "id": "4c5274e0ba564428af2d73886d17ff60:24",
+                "name": "24-91V_SF_128_vocal_hook_pitched_lost_retro_wet_Am",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.697,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Audio Effect Rack"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 26,
+                  "group": {
+                    "name": "24-91V_SF_128_vocal_hook_pitched_lost_retro_wet_Am",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "23 Vocals"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "23 Vocals",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 24,
+                "id": "4c5274e0ba564428af2d73886d17ff60:25",
+                "name": "25-DS_LTH_120_vocal_hook_male_amor_chorus_dry_Amin",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.592,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [
+                  "Compressor"
+                ],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 2,
+                  "group": {
+                    "name": "25-DS_LTH_120_vocal_hook_male_amor_chorus_dry_Amin",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "23 Vocals"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "23 Vocals",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 25,
+                "id": "4c5274e0ba564428af2d73886d17ff60:26",
+                "name": "26-AU_DAH_fx_downlifter_muffin",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.592,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 1,
+                  "group": {
+                    "name": "26-AU_DAH_fx_downlifter_muffin",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 26,
+                "id": "4c5274e0ba564428af2d73886d17ff60:27",
+                "name": "27-47_RKU_IOG_Fx_Sweep_Down_Dm",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 8,
+                  "group": {
+                    "name": "27-47_RKU_IOG_Fx_Sweep_Down_Dm",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 27,
+                "id": "4c5274e0ba564428af2d73886d17ff60:28",
+                "name": "28-91V_SF_128_vocal_fx_loop_riser_lost_gated_Am",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.85,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 21,
+                  "group": {
+                    "name": "28-91V_SF_128_vocal_fx_loop_riser_lost_gated_Am",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 28,
+                "id": "4c5274e0ba564428af2d73886d17ff60:29",
+                "name": "29-BOS_BIV_128_FX_Riser_Loop_Root_Am",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.717,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 7,
+                  "group": {
+                    "name": "29-BOS_BIV_128_FX_Riser_Loop_Root_Am",
+                    "is_foldable": false,
+                    "is_grouped": true,
+                    "fold_state": null,
+                    "group_track": "1-Group"
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "1-Group",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 29,
+                "id": "4c5274e0ba564428af2d73886d17ff60:30",
+                "name": "30-GLTCH_SFX_Ildcend",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.319,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.0,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 9,
+                  "group": {
+                    "name": "30-GLTCH_SFX_Ildcend",
+                    "is_foldable": false,
+                    "is_grouped": false,
+                    "fold_state": null,
+                    "group_track": null
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "Main",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              },
+              {
+                "index": 30,
+                "id": "4c5274e0ba564428af2d73886d17ff60:31",
+                "name": "31-SPLC-4168_FX_Loop_Radio_Noise_Feedback_Static_Fuzz",
+                "type": "audio",
+                "muted": false,
+                "soloed": false,
+                "armed": false,
+                "volume": 0.44,
+                "clips": 0,
+                "session_clip_count": 0,
+                "devices": [],
+                "details": {
+                  "sends": [
+                    0.4999997615814209,
+                    0.0
+                  ],
+                  "is_frozen": false,
+                  "color_index": 24,
+                  "group": {
+                    "name": "31-SPLC-4168_FX_Loop_Radio_Noise_Feedback_Static_Fuzz",
+                    "is_foldable": false,
+                    "is_grouped": false,
+                    "fold_state": null,
+                    "group_track": null
+                  }
+                },
+                "in": {
+                  "display_name": "Ext. In",
+                  "identifier": null
+                },
+                "out": {
+                  "display_name": "Main",
+                  "identifier": null
+                },
+                "channel": {
+                  "display_name": "",
+                  "identifier": null
+                },
+                "monitoring": 2
+              }
+            ],
+            "return_inventory": [
+              {
+                "index": 0,
+                "name": "A-Reverb",
+                "volume": 0.8500000238418579,
+                "panning": 0.0,
+                "mute": false,
+                "solo": false,
+                "devices": [
+                  {
+                    "index": 0,
+                    "name": "Reverb",
+                    "type": "audio_effect"
+                  }
+                ]
+              },
+              {
+                "index": 1,
+                "name": "B-Delay",
+                "volume": 0.8500000238418579,
+                "panning": 0.0,
+                "mute": false,
+                "solo": false,
+                "devices": [
+                  {
+                    "index": 0,
+                    "name": "Delay",
+                    "type": "audio_effect"
+                  }
+                ]
+              }
+            ]
+          },
+          "read_only": true
+        },
+        "recommendations": [
+          "Review proposal",
+          "Review proposal",
+          "Review proposal",
+          "Review proposal",
+          "Review proposal",
+          "Review proposal"
+        ]
+      },
+      "timestamp": "2026-12-04T09:00:00+00:00"
+    },
+    {
+      "kind": "proposal_created",
+      "body": {
+        "proposal_id": "sa-cleanup-001",
+        "project_id": "latin-slap-demo",
+        "specialist": "Studio Assistant",
+        "action": "review_cleanup",
+        "changes": [
+          "Review proposal",
+          "Review proposal",
+          "Review proposal",
+          "Review proposal",
+          "Review proposal",
+          "Review proposal"
+        ],
+        "approval_required": true,
+        "applied": false,
+        "proposal_sha256": "9a1cb567be477d006f85db29608b68576233ffb8750c2e03af287c2b8ce8bb78"
+      },
+      "timestamp": "2026-12-04T09:00:00+00:00"
+    },
+    {
+      "kind": "producer_rejection",
+      "body": {
+        "proposal_sha256": "9a1cb567be477d006f85db29608b68576233ffb8750c2e03af287c2b8ce8bb78",
+        "actor": "Producer",
+        "reason": "Producer wants a narrower proposal",
+        "status": "rejected"
+      },
+      "timestamp": "2026-12-04T09:00:00+00:00"
+    }
+  ]
+}
